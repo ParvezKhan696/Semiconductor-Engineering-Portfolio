@@ -1,3 +1,5 @@
+<p align="center"><img src="https://raw.githubusercontent.com/ParvezKhan696/ParvezKhan696/main/assets/profile-banner.svg" alt="Semiconductor Engineering Portfolio" width="100%"></p>
+
 # Semiconductor Engineering Portfolio
 
 **Parvez Khan | ATE Test Engineer**
@@ -5,6 +7,15 @@
 Semiconductor test development, mixed-signal and RF characterization, digital protocol debugging and engineering automation.
 
 [LinkedIn](https://www.linkedin.com/in/parvez-6361-khan/) · [GitHub profile](https://github.com/ParvezKhan696)
+
+## Featured applications
+
+<p align="center">
+<a href="https://github.com/ParvezKhan696/Semiconductor-Engineering-Portfolio/tree/main/02-ILA-Waveform-Viewer"><img src="https://raw.githubusercontent.com/ParvezKhan696/ParvezKhan696/main/assets/ila-card.svg" alt="ILA Waveform Viewer" width="48%"></a>
+<a href="https://github.com/ParvezKhan696/Semiconductor-Engineering-Portfolio/tree/main/03-JTAG-Protocol-Decoder"><img src="https://raw.githubusercontent.com/ParvezKhan696/ParvezKhan696/main/assets/jtag-card.svg" alt="JTAG Protocol Decoder" width="48%"></a><br>
+<a href="https://github.com/ParvezKhan696/Semiconductor-Engineering-Portfolio/tree/main/01-STDF-Analysis"><img src="https://raw.githubusercontent.com/ParvezKhan696/ParvezKhan696/main/assets/stdf-card.svg" alt="STDF Analysis Dashboard" width="48%"></a>
+<a href="https://github.com/ParvezKhan696/Semiconductor-Engineering-Portfolio/tree/main/04-RF-IQ-Analysis"><img src="https://raw.githubusercontent.com/ParvezKhan696/ParvezKhan696/main/assets/rf-card.svg" alt="RF IQ Analyzer" width="48%"></a>
+</p>
 
 ## Engineering projects
 
